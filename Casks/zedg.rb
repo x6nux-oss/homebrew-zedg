@@ -1,13 +1,13 @@
 cask "zedg" do
-  version "1.30.2"
+  version "1.32.0"
 
   on_arm do
-    url "https://github.com/x6nux-oss/zed-globalization/releases/download/v1.30.2/zedg-zh-cn-macos-aarch64-v1.30.2.dmg"
-    sha256 "8981d1a578404a086590ab5a08e70d06187c8b236d839fcfbdc51173b2c246c9"
+    url "https://github.com/x6nux-oss/zed-globalization/releases/download/v1.32.0/zedg-zh-cn-macos-aarch64-v1.32.0.dmg"
+    sha256 "fe62c918fae2a03a860d9cb899bec10c5717d1f34e10c061fbd8629c0c208b62"
   end
   on_intel do
-    url "https://github.com/x6nux-oss/zed-globalization/releases/download/v1.30.2/zedg-zh-cn-macos-x86_64-v1.30.2.dmg"
-    sha256 "b5889d001783b1e7ba630140389d41a39598ead29988325df5cec2a52d112514"
+    url "https://github.com/x6nux-oss/zed-globalization/releases/download/v1.32.0/zedg-zh-cn-macos-x86_64-v1.32.0.dmg"
+    sha256 "fed85609c5ade7f9f187c9cea6334435bd4c460defa06c42baeca49a3ddde11e"
   end
 
   name "ZedG"
